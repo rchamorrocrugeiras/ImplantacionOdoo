@@ -169,7 +169,7 @@ Se crearán estos dos productos:
 | Libro técnico | Bienes | 25 € | 4 % | Sí |
 
 ![alt text](capturas/19-correcion-hora-soporte.png)
-![alt text](capturas/20-correcion-libro-tecnico.png)
+![alt text](capturas/20-correcion-de-la-correcion.png)
 
 ### 7.4. Crear y confirmar el presupuesto
 
